@@ -9,31 +9,31 @@
 
     <div class="row p-2">
 
-        <div class="col-12">
+        <div class="col-6">
             <div class="kategori-item">
                 <i class="fa-solid fa-utensils text-danger"></i>
-                <span>Makanan</span>
+                <a class="nav-link" href="index.php?hal=about">Makanan</a>
             </div>
         </div>
 
-        <div class="col-12">
+        <div class="col-6">
             <div class="kategori-item">
                 <i class="fa-solid fa-mug-hot text-warning"></i>
-                <span>Minuman</span>
+                <a class="nav-link" href="index.php?hal=about">Minuman</a>
             </div>
         </div>
 
-        <div class="col-12">
+        <div class="col-6">
             <div class="kategori-item">
                 <i class="fa-solid fa-tv text-primary"></i>
-                <span>Elektronik</span>
+                <a class="nav-link" href="index.php?hal=about">Elektronik</a>
             </div>
         </div>
 
-        <div class="col-12">
+        <div class="col-6">
             <div class="kategori-item">
                 <i class="fa-solid fa-couch text-success"></i>
-                <span>Furniture</span>
+                <a class="nav-link" href="index.php?hal=about">Furniture</a>
             </div>
         </div>
 
