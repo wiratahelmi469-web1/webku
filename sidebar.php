@@ -33,7 +33,7 @@
         <div class="col-6">
             <div class="kategori-item">
                 <i class="fa-solid fa-couch text-success"></i>
-                <a class="nav-link" href="index.php?hal=about">Furniture</a>
+                <a class="nav-link" href="index.php?hal=about">Furnitur</a>
             </div>
         </div>
 
